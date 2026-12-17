@@ -40,7 +40,7 @@
     {
       "repository": "Attendance",
       "name": "Attendance",
-      "summary": "Attendance, hours, and lunch tracking",
+      "summary": "Attendance, hours, lunch tracking, and return reminders",
       "include_prereleases": false,
       "allow_debug": false,
       "release_tag_prefix": "v",
