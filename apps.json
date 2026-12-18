@@ -88,6 +88,15 @@
       "asset_pattern": "^External-Cam-v.*\\.apk$"
     },
     {
+      "repository": "Dinner-Spinner",
+      "name": "Dinner Spinner",
+      "summary": "Swipe-powered restaurant wheel with meal categories, selectable brand art and spin history",
+      "include_prereleases": false,
+      "allow_debug": false,
+      "release_tag_prefix": "droidify-",
+      "asset_pattern": "^Dinner-Spinner-droidify-[0-9]+\\.apk$"
+    },
+    {
       "repository": "PokeDialer-Revived",
       "name": "PokeDialer Revived",
       "summary": "Experimental dialer; excluded until call safety is verified",
